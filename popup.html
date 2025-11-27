@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn URL Cleaner</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">🔗</div>
+            <h1>LinkedIn URL Cleaner</h1>
+        </div>
+        
+        <div class="content">
+            <p class="description">
+                Clean LinkedIn profile URLs by removing query parameters and adding trailing slash.
+            </p>
+            
+            <div class="example">
+                <h3>Example:</h3>
+                <div class="url-example">
+                    <div class="url-label">Original:</div>
+                    <div class="url-text original">
+                        https://www.linkedin.com/in/tiagosoriano?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAC7jCS4ByRU5l-IncvihmmETAzHORoy0ADA&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_browsemaps_see_all%3BsAdjg%2BffTIOxWhQFF1%2FTQA%3D%3D
+                    </div>
+                </div>
+                
+                <div class="arrow">↓</div>
+                
+                <div class="url-example">
+                    <div class="url-label">Cleaned:</div>
+                    <div class="url-text cleaned">
+                        https://www.linkedin.com/in/tiagosoriano/
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features">
+                <h3>How to use:</h3>
+                <ul>
+                    <li>Right-click on any LinkedIn profile page or link</li>
+                    <li>Select "Copy clean URL" from the context menu</li>
+                    <li>Or use keyboard shortcut <kbd>Ctrl+Shift+L</kbd></li>
+                    <li>Or click the floating button on profile pages</li>
+                </ul>
+            </div>
+            
+            <div class="current-page">
+                <button id="cleanCurrentUrl" class="primary-btn">
+                    Copy Clean URL for Current Page
+                </button>
+            </div>
+            
+            <div class="footer">
+                <div class="version">Version 1.0</div>
+                <div class="status" id="status"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

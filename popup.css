@@ -1,0 +1,220 @@
+/* LinkedIn URL Cleaner - Popup Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #0077b5 0%, #005885 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.content {
+    padding: 20px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.example {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.example h3 {
+    color: #0077b5;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.url-example {
+    margin-bottom: 8px;
+}
+
+.url-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.url-text {
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 11px;
+    padding: 8px;
+    border-radius: 4px;
+    word-break: break-all;
+    line-height: 1.4;
+}
+
+.url-text.original {
+    background: #fff5f5;
+    border: 1px solid #fed7d7;
+    color: #c53030;
+}
+
+.url-text.cleaned {
+    background: #f0fff4;
+    border: 1px solid #c6f6d5;
+    color: #2f855a;
+}
+
+.arrow {
+    text-align: center;
+    font-size: 16px;
+    color: #0077b5;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.features {
+    margin-bottom: 20px;
+}
+
+.features h3 {
+    color: #0077b5;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    padding: 6px 0;
+    font-size: 13px;
+    color: #555;
+    position: relative;
+    padding-left: 20px;
+}
+
+.features li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #28a745;
+    font-weight: bold;
+}
+
+kbd {
+    background: #e9ecef;
+    border: 1px solid #adb5bd;
+    border-radius: 3px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+    color: #495057;
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 2px 4px;
+    white-space: nowrap;
+}
+
+.current-page {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #0077b5 0%, #005885 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 119, 181, 0.3);
+}
+
+.primary-btn:hover {
+    background: linear-gradient(135deg, #005885 0%, #004066 100%);
+    box-shadow: 0 4px 12px rgba(0, 119, 181, 0.4);
+}
+
+.primary-btn:active {
+    background: linear-gradient(135deg, #004066 0%, #003052 100%);
+}
+
+.primary-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.footer {
+    border-top: 1px solid #e9ecef;
+    padding-top: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #666;
+}
+
+.version {
+    font-weight: 500;
+}
+
+.status {
+    font-weight: 600;
+}
+
+.status.success {
+    color: #28a745;
+}
+
+.status.error {
+    color: #dc3545;
+}
+
+/* Responsive adjustments */
+@media (max-width: 450px) {
+    body {
+        width: 100vw;
+    }
+    
+    .container {
+        margin: 0;
+        border-radius: 0;
+    }
+}
